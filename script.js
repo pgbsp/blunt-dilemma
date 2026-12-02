@@ -310,7 +310,7 @@ function showOutcome() {
 const TROOP_LINES = {
   "1": { // Blunt forming NW; Confederate ridge arc
     union: [
-      [[15,31],[18,20]],             // Blunt arriving
+      [[9,31],[18,20]],             // Blunt arriving
       [[55,22],[54,49]],
       [[75,20],[82,25]]
     ],
