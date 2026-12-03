@@ -311,10 +311,7 @@ const TROOP_LINES = {
   "1": { // Blunt forming NW; Confederate ridge arc
     union: [
       [[9,31],[18,20]] ],             // Blunt arriving
-    conf: [
-      [[13,45],[34,76]],
-      [[48,57],[62,58]],
-      [[78,62],[55,45]]
+    conf: [ [[20,60],[34,58],[48,57],[62,58],[78,62]]
     ]
   },
   "2": { // artillery deployment NW
